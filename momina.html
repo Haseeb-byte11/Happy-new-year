@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2026 - Dedicated to Momina Faisal</title>
+    <!-- Google Fonts: Playfair Display for elegant headings, Poppins for clean body text -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* Reset and base styles for clean layout */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffe6f0, #e6ccff, #fff5e6); /* Soft romantic gradient: pastel pinks, purples, warm tones */
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+            scroll-snap-type: y mandatory; /* Smooth snap scrolling for sections */
+        }
+        /* Floating hearts animation for subtle romantic effect */
+        .heart {
+            position: fixed; /* Fixed to float across all sections */
+            font-size: 1.5rem;
+            color: rgba(255, 182, 193, 0.6); /* Soft pink hearts */
+            animation: float 6s ease-in-out infinite;
+            pointer-events: none;
+            z-index: 0;
+        }
+        .heart:nth-child(1) { top: 10%; left: 10%; animation-delay: 0s; }
+        .heart:nth-child(2) { top: 20%; right: 15%; animation-delay: 1s; }
+        .heart:nth-child(3) { top: 60%; left: 20%; animation-delay: 2s; }
+        .heart:nth-child(4) { top: 80%; right: 10%; animation-delay: 3s; }
+        .heart:nth-child(5) { top: 40%; left: 80%; animation-delay: 4s; }
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.6; }
+            50% { transform: translateY(-20px) rotate(10deg); opacity: 1; }
+        }
+        /* Cute doodles with multiple pop-up animations */
+        .doodle {
+            position: fixed;
+            font-size: 2rem;
+            opacity: 0;
+            transform: scale(0);
+            animation: popUp 0.8s ease-out forwards;
+            pointer-events: none;
+            z-index: 2;
+        }
+        /* More doodles with staggered delays for multiple pop-ups */
+        .doodle:nth-child(6) { top: 15%; left: 20%; animation-delay: 2s; }
+        .doodle:nth-child(7) { top: 50%; right: 25%; animation-delay: 4s; }
+        .doodle:nth-child(8) { top: 75%; left: 30%; animation-delay: 6s; }
+        .doodle:nth-child(9) { top: 25%; right: 40%; animation-delay: 8s; }
+        .doodle:nth-child(10) { top: 65%; left: 50%; animation-delay: 10s; }
+        .doodle:nth-child(11) { top: 35%; left: 70%; animation-delay: 12s; }
+        .doodle:nth-child(12) { top: 85%; right: 50%; animation-delay: 14s; }
+        .doodle:nth-child(13) { top: 5%; right: 70%; animation-delay: 16s; }
+        .doodle:nth-child(14) { top: 55%; left: 5%; animation-delay: 18s; }
+        .doodle:nth-child(15) { top: 45%; right: 5%; animation-delay: 20s; }
+        @keyframes popUp {
+            0% { opacity: 0; transform: scale(0) rotate(0deg); }
+            50% { opacity: 1; transform: scale(1.2) rotate(10deg); }
+            100% { opacity: 1; transform: scale(1) rotate(0deg); }
+        }
+        /* Section container for full-height scrollable areas */
+        .section {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            scroll-snap-align: start;
+            position: relative;
+            z-index: 1;
+            cursor: pointer; /* Indicate clickable */
+        }
+        /* Glassmorphism card with backdrop blur for modern aesthetic */
+        .card {
+            background: rgba(255, 255, 255, 0.2); /* Semi-transparent for glass effect */
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 20px;
+            padding: 2rem;
+            max-width: 600px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            animation: fadeInSlideUp 2s ease-out; /* Smooth fade-in and slide-up */
+            transition: transform 0.3s ease, box-shadow 0.3s ease; /* For hover and click effects */
+        }
+        /* Click animation: bounce effect */
+        .card.clicked {
+            animation: bounce 0.6s ease;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        @keyframes fadeInSlideUp {
+            0% { opacity: 0; transform: translateY(50px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        /* Gentle glowing hover effect on the card */
+        .card:hover {
+            box-shadow: 0 8px 32px rgba(255, 182, 193, 0.3); /* Soft pink glow */
+            transform: scale(1.02); /* Slight scale on hover */
+        }
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #5a4a7a; /* Deep purple for elegance */
+            margin-bottom: 1rem;
+            transition: color 0.3s ease;
+        }
+        h1:hover {
+            color: #8b5cf6; /* Subtle glow on hover */
+        }
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #4a4a4a;
+            margin-bottom: 1.5rem;
+        }
+        .signature {
+            font-style: italic;
+            color: #7a5a8a;
+            margin-top: 2rem;
+            font-weight: 500;
+            text-shadow: 0 0 10px rgba(255, 182, 193, 0.5); /* Gentle glow */
+        }
+        /* Mute button for music control */
+        .mute-btn {
+            position: fixed;
+            top: 1rem;
+            right: 1rem;
+            background: rgba(255, 255, 255, 0.3);
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: background 0.3s ease;
+            z-index: 10;
+        }
+        .mute-btn:hover {
+            background: rgba(255, 255, 255, 0.5);
+        }
+        /* Surprise box animation section */
+        .surprise-section {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            scroll-snap-align: start;
+            position: relative;
+            z-index: 1;
+        }
+        .cartoon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+        .box {
+            font-size: 3rem;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        .box:hover {
+            transform: scale(1.1);
+        }
+        .box.open {
+            animation: openBox 1s ease forwards;
+        }
+        @keyframes openBox {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2) rotate(10deg); }
+            100% { transform: scale(0.8) rotate(0deg); content: "🎉"; } /* Change to open box or confetti */
+        }
+        .surprise-message {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.5s ease, transform 0.5s ease;
+            font-size: 1.2rem;
+            color: #5a4a7a;
+            text-align: center;
+            max-width: 400px;
+        }
+        .surprise-message.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Responsive design: mobile-first, adjusts for smaller screens */
+        @media (max-width: 768px) {
+            .card {
+                padding: 1.5rem;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            p {
+                font-size: 1rem;
+            }
+            .doodle {
+                font-size: 1.5rem; /* Smaller on mobile */
+            }
+            .cartoon {
+                font-size: 3rem;
+            }
+            .box {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating hearts for romantic animation across all sections -->
+    <div class="heart">❤️</div>
+    <div class="heart">💖</div>
+    <div class="heart">💕</div>
+    <div class="heart">🌸</div>
+    <div class="heart">✨</div>
+
+    <!-- Cute doodles with multiple pop-up animations -->
+    <div class="doodle">😊</div>
+    <div class="doodle">🎵</div>
+    <div class="doodle">🌟</div>
+    <div class="doodle">💫</div>
+    <div class="doodle">🎶</div>
+    <div class="doodle">🌈</div>
+    <div class="doodle">💖</div>
+    <div class="doodle">🎉</div>
+    <div class="doodle">🌸</div>
+    <div class="doodle">✨</div>
+
+    <!-- Mute button for music control -->
+    <button class="mute-btn" id="muteBtn" title="Mute/Unmute Music">🔊</button>
+
+    <!-- Front-end surprise box section -->
+    <div class="surprise-section">
+        <div class="cartoon">🐻</div> <!-- Cute cartoon bear -->
+        <div class="box" id="surpriseBox">🎁</div> <!-- Surprise box -->
+        <p>Click it to open!</p>
+        <div class="surprise-message" id="surpriseMessage">
+            Happy New Year 2026, Momina Faisal! May this year bring you endless joy, love, and blessings. Open your heart to new adventures—scroll down for more heartfelt wishes. 🎉✨
+        </div>
+    </div>
+
+    <!-- Section 1: About Hafsa Cousin with New Year Blessings -->
+    <div class="section" id="section1">
+        <div class="card">
+            <h1>About Your Cousin Hafsa - Happy New Year Blessings</h1>
+            <p>
+                Momina Faisal, as we welcome 2026, let's celebrate the adorable charm of your cousin Hafsa. Her infectious cuteness lights up every room, and in this New Year, I bless her with even more joy, laughter, and growth. May Hafsa's bubbly personality continue to inspire you, reminding us all of life's simple beauties. Here's to a year filled with family warmth and cherished moments—blessings for Hafsa's bright future and your bond that grows stronger each day. Happy New Year! 💖
+            </p>
+        </div>
+    </div>
+
+    <!-- Section 2: Music Taste and Brent Faiyaz with New Year Blessings -->
+    <div class="section" id="section2">
+        <div class="card">
+            <h1>Your Amazing Music Taste - Happy New Year Blessings</h1>
+            <p>
+                And as 2026 unfolds, Momina Faisal, your impeccable music taste shines brighter than ever. Brent Faiyaz's soulful vibes mirror your elegance, and I bless you with melodies that uplift your spirit throughout the year. May your playlists bring peace, inspiration, and new discoveries—let this New Year amplify your passion for music and fill your days with harmony. You're unique, and your taste is a gift; blessings for creativity and joy in every note. Happy New Year! 🎵✨
+            </p>
+        </div>
+    </div>
+
+    <!-- Section 3: How Good a Friend She Is with New Year Blessings -->
+    <div class="section" id="section3">
+        <div class="card">
+            <h1>What a Wonderful Friend You Are - Happy New Year Blessings</h1>
+            <p>
+                Beyond all, Momina Faisal, you're an extraordinary friend whose loyalty and care make the world better. In 2026, I bless you with abundant love, strength, and new connections that enrich your life. May your friendships deepen, your heart stay full, and every challenge turn into a triumph. You're valued, admired, and irreplaceable—here's to a year of grace, laughter, and unforgettable memories. Happy New Year, my dear friend! 🌟💕
+            </p>
+            <div class="signature">— Someone who truly admires you, with blessings for 2026</div>
+        </div>
+    </div>
+
+    <!-- Background music: soft romantic instrumental, autoplay with fallback -->
+    <audio id="bgMusic" loop autoplay>
+        <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.wav" type="audio/wav"> <!-- Placeholder: Replace with a free romantic track, e.g., from Bensound or Freesound -->
+        Your browser does not support the audio element.
+    </audio>
+
+    <script>
+        // Minimal JavaScript for mute/unmute functionality
+        const music = document.getElementById('bgMusic');
+        const muteBtn = document.getElementById('muteBtn');
+        let isMuted = false;
+
+        muteBtn.addEventListener('click', () => {
+            if (isMuted) {
+                music.muted = false;
+                muteBtn.textContent = '🔊'; // Unmute icon
+            } else {
+                music.muted = true;
+                muteBtn.textContent = '🔇'; // Mute icon
+            }
+            isMuted = !isMuted;
+        });
+
+        // Graceful fallback: Handle autoplay restrictions by allowing manual play if blocked
+        music.addEventListener('play', () => {
+            console.log('Music is playing');
+        });
+        music.addEventListener('pause', () => {
+            console.log('Music is paused');
+        });
+
+        // Add click animations to sections
+        const sections = document.querySelectorAll('.section');
+        sections.forEach(section => {
+            section.addEventListener('click', () => {
+                const card = section.querySelector('.card');
+                card.classList.add('clicked');
+                // Remove the class after animation to allow re-click
+                setTimeout(() => {
+                    card.classList.remove('clicked');
+                }, 600); // Match animation duration
+            });
+        });
+
+        // Surprise box click animation
+        const surpriseBox = document.getElementById('surpriseBox');
+        const surpriseMessage = document.getElementById('surpriseMessage');
+        surpriseBox.addEventListener('click', () => {
+            surpriseBox.classList.add('open');
+            setTimeout(() => {
+                surpriseMessage.classList.add('show');
+            }, 500); // Delay to show message after box animation
+        });
+    </script>
+</body>
+</html>
